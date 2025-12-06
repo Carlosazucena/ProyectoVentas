@@ -1,0 +1,312 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\reportesform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\reportesform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\reportesform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\reportesform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\reportesform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\reportesform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\registroventasform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\registroventasform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\registroventasform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\registroventasform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\registroventasform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\registroventasform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\menuprincipalform..designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\menuprincipalform..designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\menuprincipalform..vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\menuprincipalform..vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\menuprincipalform..vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\menuprincipalform..vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\loginform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\loginform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\loginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\loginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\loginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\loginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\inventarioform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\inventarioform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\inventarioform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\inventarioform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\inventarioform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\inventarioform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\datastore.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\datastore.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|c:\\users\\mineducyt\\source\\repos\\sistemavemtas\\ventasapp\\ventasapp.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{2C0E836F-0B68-4425-837B-924344116678}|VentasApp\\VentasApp.vbproj|solutionrelative:ventasapp\\ventasapp.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DataStore.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\DataStore.vb",
+              "RelativeDocumentMoniker": "VentasApp\\DataStore.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\DataStore.vb",
+              "RelativeToolTip": "VentasApp\\DataStore.vb",
+              "ViewState": "AgIAADkAAAAAAAAAAAAwwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-06T01:52:42.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReportesForm.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\ReportesForm.Designer.vb",
+              "RelativeDocumentMoniker": "VentasApp\\ReportesForm.Designer.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\ReportesForm.Designer.vb",
+              "RelativeToolTip": "VentasApp\\ReportesForm.Designer.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-06T01:50:13.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportesForm.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\ReportesForm.vb",
+              "RelativeDocumentMoniker": "VentasApp\\ReportesForm.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\ReportesForm.vb",
+              "RelativeToolTip": "VentasApp\\ReportesForm.vb",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwAMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-06T01:31:10.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegistroVentasForm.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\RegistroVentasForm.Designer.vb",
+              "RelativeDocumentMoniker": "VentasApp\\RegistroVentasForm.Designer.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\RegistroVentasForm.Designer.vb",
+              "RelativeToolTip": "VentasApp\\RegistroVentasForm.Designer.vb",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-06T00:33:14.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegistroVentasForm.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\RegistroVentasForm.vb",
+              "RelativeDocumentMoniker": "VentasApp\\RegistroVentasForm.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\RegistroVentasForm.vb",
+              "RelativeToolTip": "VentasApp\\RegistroVentasForm.vb",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAmwI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-06T00:32:57.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InventarioForm.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\InventarioForm.Designer.vb",
+              "RelativeDocumentMoniker": "VentasApp\\InventarioForm.Designer.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\InventarioForm.Designer.vb",
+              "RelativeToolTip": "VentasApp\\InventarioForm.Designer.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T23:57:35.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InventarioForm.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\InventarioForm.vb",
+              "RelativeDocumentMoniker": "VentasApp\\InventarioForm.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\InventarioForm.vb",
+              "RelativeToolTip": "VentasApp\\InventarioForm.vb",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T16:27:56.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MenuPrincipalForm..Designer.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\MenuPrincipalForm..Designer.vb",
+              "RelativeDocumentMoniker": "VentasApp\\MenuPrincipalForm..Designer.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\MenuPrincipalForm..Designer.vb",
+              "RelativeToolTip": "VentasApp\\MenuPrincipalForm..Designer.vb",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAowHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T16:10:09.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationEvents.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\ApplicationEvents.vb",
+              "RelativeDocumentMoniker": "VentasApp\\ApplicationEvents.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\ApplicationEvents.vb",
+              "RelativeToolTip": "VentasApp\\ApplicationEvents.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T00:39:48.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginForm.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\LoginForm.Designer.vb",
+              "RelativeDocumentMoniker": "VentasApp\\LoginForm.Designer.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\LoginForm.Designer.vb",
+              "RelativeToolTip": "VentasApp\\LoginForm.Designer.vb",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T00:11:54.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuPrincipalForm..vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\MenuPrincipalForm..vb",
+              "RelativeDocumentMoniker": "VentasApp\\MenuPrincipalForm..vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\MenuPrincipalForm..vb",
+              "RelativeToolTip": "VentasApp\\MenuPrincipalForm..vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T00:32:07.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginForm.vb",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\LoginForm.vb",
+              "RelativeDocumentMoniker": "VentasApp\\LoginForm.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\LoginForm.vb",
+              "RelativeToolTip": "VentasApp\\LoginForm.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T00:11:18.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VentasApp",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\VentasApp.vbproj",
+              "RelativeDocumentMoniker": "VentasApp\\VentasApp.vbproj",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\VentasApp.vbproj",
+              "RelativeToolTip": "VentasApp\\VentasApp.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2025-12-05T00:07:30.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportesForm.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\ReportesForm.vb",
+              "RelativeDocumentMoniker": "VentasApp\\ReportesForm.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\ReportesForm.vb [Dise\u00F1o]",
+              "RelativeToolTip": "VentasApp\\ReportesForm.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T00:04:39.204Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InventarioForm.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\InventarioForm.vb",
+              "RelativeDocumentMoniker": "VentasApp\\InventarioForm.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\InventarioForm.vb [Dise\u00F1o]",
+              "RelativeToolTip": "VentasApp\\InventarioForm.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T00:04:22.91Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegistroVentasForm.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\RegistroVentasForm.vb",
+              "RelativeDocumentMoniker": "VentasApp\\RegistroVentasForm.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\RegistroVentasForm.vb [Dise\u00F1o]",
+              "RelativeToolTip": "VentasApp\\RegistroVentasForm.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T00:04:05.649Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginForm.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\LoginForm.vb",
+              "RelativeDocumentMoniker": "VentasApp\\LoginForm.vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\LoginForm.vb [Dise\u00F1o]",
+              "RelativeToolTip": "VentasApp\\LoginForm.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-05T00:03:40.919Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MenuPrincipalForm..vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\MenuPrincipalForm..vb",
+              "RelativeDocumentMoniker": "VentasApp\\MenuPrincipalForm..vb",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\SistemaVemtas\\VentasApp\\MenuPrincipalForm..vb [Dise\u00F1o]",
+              "RelativeToolTip": "VentasApp\\MenuPrincipalForm..vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-04T23:54:13.632Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
